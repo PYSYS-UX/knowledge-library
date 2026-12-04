@@ -37,8 +37,8 @@ Maintain a library that is easy to browse, trustworthy, and able to grow without
 
 ## Capture and update loop
 
-1. **Recognise durable knowledge.** Save a reusable explanation, decision, checklist, verified source, correction, or learning step—not casual discussion.
-2. **Choose the destination.** Prefer the narrowest existing topic page. Keep storage by topic; maintain learning order in a separate path or index.
+1. **Run a capture pass before ending substantive topical work.** Scan the conversation for at least one reusable explanation, decision, checklist, verified source, correction, or learning step; save it when the update rule permits. Do not turn casual discussion into an archive.
+2. **Choose the destination.** Prefer the narrowest existing topic page. When a conversation expands knowledge about an existing subject—such as devices, networks, or security—update that subject page rather than creating a parallel note. Keep storage by topic; maintain learning order in a separate path or index.
 3. **Check provenance.** Use primary or authoritative sources for material factual claims. Preserve user decisions as attributed local context, not universal fact.
 4. **Write concisely.** Lead with the main point. Add one practical action, one caution, relevant organisation context, links, and sources where appropriate.
 5. **Update metadata.** Keep title, type, tags, status, and reviewed date consistent with the library’s format. Get the current date from the system rather than guessing.
