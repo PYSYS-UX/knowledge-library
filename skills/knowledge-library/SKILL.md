@@ -35,6 +35,8 @@ Maintain a library that is easy to browse, trustworthy, and able to grow without
 4. Read [references/update-decision.md](references/update-decision.md) before editing a library from a conversation.
 5. Read [references/library-lifecycle.md](references/library-lifecycle.md) when creating or redesigning a library.
 6. Read [references/hermes-integration.md](references/hermes-integration.md) before configuring this skill for Hermes.
+7. Read [references/obsidian-integration.md](references/obsidian-integration.md) before adding Obsidian links or GitHub documentation choices.
+8. Read [references/tool-awareness.md](references/tool-awareness.md) before documenting installed or proposed tools.
 
 ## Capture and update loop
 
@@ -74,6 +76,10 @@ library/
 ```
 
 Do not use folder position as a learning sequence. New content belongs in its topic folder; learning paths link to topics in the recommended order.
+
+## Obsidian and GitHub compatibility
+
+Use relative Markdown links as the portable default. Add Obsidian wikilinks only when the library manifest requests `link_style: dual` or `link_style: wikilink`; maintain a unique landing note and topic maps of content. Do not create a GitHub Wiki as a duplicate source unless the user explicitly gives it a distinct purpose.
 
 ## Content style
 

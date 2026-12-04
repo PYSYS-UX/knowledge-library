@@ -3,6 +3,7 @@
 from __future__ import annotations
 import re
 import sys
+from urllib.parse import unquote
 from pathlib import Path
 
 REQUIRED = ('**→ Main idea:**', '## 🟢 Do this now', '## 🔴 Avoid', '## 🧭 Learn next', '## Sources')
@@ -32,7 +33,7 @@ def main() -> int:
             target = match.group(1)
             if '://' in target or target.startswith('mailto:'):
                 continue
-            if not (doc.parent / target).resolve().exists():
+            if not (doc.parent / unquote(target)).resolve().exists():
                 errors.append(f'{doc.relative_to(root)}: broken link {target}')
     print(f'Checked {checked} quick-reference document(s).')
     if errors:

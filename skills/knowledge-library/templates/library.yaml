@@ -1,0 +1,8 @@
+library: <Library Name>
+schema_version: 1
+link_style: markdown # markdown | dual | wikilink
+canonical_link_style: markdown
+obsidian_wikilinks: false
+review_cadence: annual
+source_policy: primary-or-authoritative
+sensitive_content: never-store-credentials-personal-data-or-raw-incidents

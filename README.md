@@ -34,7 +34,8 @@ knowledge-library/
 │   │   └── update-decision.md      # when to update vs ask
 │   ├── templates/
 │   │   ├── library-readme.md
-│   │   └── quick-reference.md
+│   │   ├── quick-reference.md
+│   │   └── library.yaml
 │   └── scripts/
 │       └── validate_library.py     # dependency-free structural checks
 ├── AGENTS.md                       # contributor and agent rules
@@ -72,3 +73,11 @@ Keep the generic capture, update, validation, and navigation rules in `knowledge
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Obsidian compatibility
+
+The skill supports a portable-first, **dual-link** model: ordinary relative Markdown links remain canonical, while an Obsidian library can add `[[wikilinks]]`, aliases, a unique landing note, and topic maps of content. See [Obsidian integration](skills/knowledge-library/references/obsidian-integration.md).
+
+## Tool awareness
+
+The skill can document installed and proposed tools before they are enabled. It records purpose, publisher, permissions, local data, network exposure, resource cost, update path, removal path, and real risks. See [Tool awareness](skills/knowledge-library/references/tool-awareness.md).
