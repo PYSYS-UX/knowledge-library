@@ -34,6 +34,7 @@ Maintain a library that is easy to browse, trustworthy, and able to grow without
 3. Read related documents before deciding whether a new document is necessary.
 4. Read [references/update-decision.md](references/update-decision.md) before editing a library from a conversation.
 5. Read [references/library-lifecycle.md](references/library-lifecycle.md) when creating or redesigning a library.
+6. Read [references/hermes-integration.md](references/hermes-integration.md) before configuring this skill for Hermes.
 
 ## Capture and update loop
 
